@@ -10,7 +10,7 @@
     Idempotent Microsoft Graph + Azure RBAC deployment that provisions the full
     identity substrate for a Zero Trust IAM reference architecture:
  
-      1. Four named identities (Executive, Technical Ops x2, Player roster x4,
+      1. Nine named identities (Executive x2, Technical Ops x2, Player roster x4,
          Cloud Security Admin) — see PERSONA MANIFEST below.
       2. Three Entra ID security groups implementing tiered access:
            - Sec-USA-ExecManagement   (role-assignable; Global Reader)
@@ -30,7 +30,7 @@
          approval on every activation request.
  
 .NOTES
-    Author:   Derrick Lattimore — Senior Cyber GRC Architect
+    Author:   Derrick Lattimore (portfolio author)
     Purpose:  Portfolio / reference implementation of a Zero Trust Entra ID
               identity plane. Designed to be run against a disposable lab
               or demo tenant (e.g. a Microsoft 365 Developer Program tenant).
@@ -126,7 +126,7 @@ $Personas = @(
     [PSCustomObject]@{ DisplayName = "Weston McKennie"; MailNickname = "weston.mckennie"; JobTitle = "Player"; Department = "Player Roster"; Group = "Sec-USA-PlayerRosters" }
     [PSCustomObject]@{ DisplayName = "Sophia Smith"; MailNickname = "sophia.smith"; JobTitle = "Player"; Department = "Player Roster"; Group = "Sec-USA-PlayerRosters" }
     [PSCustomObject]@{ DisplayName = "Trinity Rodman"; MailNickname = "trinity.rodman"; JobTitle = "Player"; Department = "Player Roster"; Group = "Sec-USA-PlayerRosters" }
-    [PSCustomObject]@{ DisplayName = "Derrick Lattimore"; MailNickname = "derrick.lattimore"; JobTitle = "Senior Cyber GRC Architect"; Department = "Cloud Infrastructure Security"; Group = $null }
+    [PSCustomObject]@{ DisplayName = "Derrick Lattimore"; MailNickname = "derrick.lattimore"; JobTitle = "Lab Security Administrator"; Department = "Cloud Infrastructure Security"; Group = $null }
 )
  
 function New-OrGetEntraUser {
