@@ -4,9 +4,11 @@
 
 **Scope:** Maps every automated action in `Deployment_Script.ps1` and every policy defined in `Implementation_Guide.md` to the specific NIST SP 800-53 Rev. 5 control(s) it implements, partially implements, or supports as compensating evidence.
 
-**How to read the "Satisfaction" column:**
+**How to read the "Satisfaction" column (design assessment, not audit results):**
 
-- **Full** — the technical control alone satisfies the NIST control intent for this environment.  
+This matrix records intended control coverage. Evidence Source names the artifact or log that would be used to validate each claim, not necessarily an artifact captured in this repository. Published user/group screenshots are evidence of the identity configuration only. PIM activation, Conditional Access policy enforcement, logging, access reviews and inherited platform capabilities require separate validation. No row is a formal compliance or authorization determination.
+
+- **Full** — the design targets the technical control intent for this environment; implementation and operating effectiveness still require verification.  
 - **Partial** — the technical control is necessary but not sufficient; a documented organizational process (policy, review cadence, personnel action) is required alongside it. This is called out explicitly rather than glossed over, because an assessor will ask for the missing half regardless of what the automation does.
 
 ---
