@@ -2,7 +2,9 @@
 
 ### Microsoft Entra ID Reference Implementation
 
-**Author:** Derrick Lattimore, Senior Cyber GRC Architect **Scope:** Entra ID tenant identity plane, Azure RBAC boundary, Conditional Access, and Privileged Identity Management (PIM) **Status:** Reference architecture — lab/portfolio deployment
+**Author:** Derrick Lattimore (portfolio author) **Scope:** Entra ID tenant identity plane, Azure RBAC boundary, Conditional Access, and Privileged Identity Management (PIM) **Status:** Reference architecture and lab deployment
+
+**Evidence boundary:** This guide describes the intended architecture. Published evidence covers tenant identities and groups; Conditional Access policies, access reviews, PIM activation tests and centralized log retention are designs unless separately verified. The deployment script prepares group targets for downstream Conditional Access deployment.
 
 **Disclaimer:** The persona roster (Executive Management, Technical Operations, Player Rosters) is a fictional staffing scenario used to model an organization with realistic tiering — executive, operational, end-user, and privileged-admin roles. This is a demonstration of IAM architecture patterns and is not affiliated with, or representative of, any real organization.
 
